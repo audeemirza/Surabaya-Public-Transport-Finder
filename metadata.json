@@ -1,0 +1,5 @@
+{
+  "name": "Surabaya Public Transport Finder",
+  "description": "An AI assistant to help find Suroboyo Bus and Wira Wiri Feeder routes in Surabaya. Handles typos and provides clear, categorized route information.",
+  "requestFramePermissions": []
+}
